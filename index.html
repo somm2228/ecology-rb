@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экология Башкортостана</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #2b3a2e;
+      background: #f4f8f4;
+      line-height: 1.6;
+    }
+
+    /* Шапка */
+    header {
+      background: linear-gradient(135deg, #1b5e20, #388e3c);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.4rem; margin-bottom: 10px; }
+    header p { font-size: 1.15rem; opacity: .9; }
+
+    /* Навигация */
+    nav {
+      background: #14401a;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #dcedc8;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color .2s;
+    }
+    nav a:hover { color: #fff; }
+
+    /* Секции */
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      color: #1b5e20;
+      font-size: 1.8rem;
+      margin-bottom: 18px;
+      border-left: 5px solid #66bb6a;
+      padding-left: 12px;
+    }
+    section p { margin-bottom: 12px; }
+
+    /* Карточки проблем */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    }
+    .card h3 { color: #2e7d32; margin-bottom: 8px; }
+
+    /* Советы */
+    .tips li {
+      margin: 10px 0 10px 20px;
+    }
+
+    /* Контакты */
+    .contacts {
+      background: #1b5e20;
+      color: #fff;
+      text-align: center;
+      border-radius: 12px;
+      padding: 40px 20px;
+    }
+    .contacts h2 { color: #c8e6c9; border-color: #c8e6c9; }
+    .contacts a {
+      color: #a5d6a7;
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      margin: 10px;
+    }
+    .contacts a:hover { color: #fff; text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #14401a;
+      color: #a5d6a7;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌿 Экология Башкортостана</h1>
+    <p>Бережём природу родного края вместе</p>
+  </header>
+
+  <nav>
+    <a href="#about">О проекте</a>
+    <a href="#problems">Проблемы</a>
+    <a href="#tips">Что можем сделать</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <section id="about">
+    <h2>О проекте</h2>
+    <p>Башкортостан — один из самых живописных регионов России: горы Урала,
+       реки Агидель и Нугуш, Шиханы, национальный парк «Башкирия» и заповедник
+       «Шульган-Таш». Наша задача — сохранить это богатство для будущих поколений.
+       Сайт создан, чтобы рассказывать об экологических проблемах региона
+       и о том, что может сделать каждый из нас.</p>
+  </section>
+
+  <section id="problems">
+    <h2>Экологические проблемы региона</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Загрязнение воздуха</h3>
+        <p>Промышленные города республики — Уфа, Стерлитамак, Салават —
+           страдают от выбросов предприятий и выхлопных газов транспорта.</p>
+      </div>
+      <div class="card">
+        <h3>Состояние рек</h3>
+        <p>Реки Агидель (Белая) и Уфа нуждаются в защите от промышленных
+           и бытовых стоков.</p>
+      </div>
+      <div class="card">
+        <h3>Отходы</h3>
+        <p>Рост объёмов мусора и переполненные свалки — проблема, которую
+           решают раздельный сбор и переработка.</p>
+      </div>
+      <div class="card">
+        <h3>Сохранение лесов</h3>
+        <p>Леса занимают около 40% территории республики. Важно беречь их
+           от вырубок и пожаров.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <h2>Что можем сделать мы</h2>
+    <ul class="tips">
+      <li>Сортировать отходы и сдавать макулатуру, пластик и стекло в пункты приёма.</li>
+      <li>Участвовать в субботниках и акциях по посадке деревьев.</li>
+      <li>Убирать за собой после пикников и не оставлять костры без присмотра.</li>
+      <li>Экономить воду и электричество дома.</li>
+      <li>Сообщать о нарушениях в природоохранную прокуратуру и Минэкологии РБ.</li>
+    </ul>
+  </section>
+
+  <section id="contacts">
+    <div class="contacts">
+      <h2>Связаться с нами</h2>
+      <p>Хотите принять участие в акциях или задать вопрос? Пишите и звоните!</p>
+      <a href="tel:+79964032560">📞 +7 (996) 403-25-60</a><br>
+      <a href="https://vk.ru/kariii_nnna" target="_blank">💬 Мы ВКонтакте</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Экология Башкортостана. Берегите природу!
+  </footer>
+
+</body>
+</html>
